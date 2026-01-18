@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/vkannantech/clivon/main/public/icon.png" width="128" />
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjFLZhjtTcYfXQ21ApcNRTXeWogkIp3SjVpIFNQ2UXZBrm2-MDXpxPrcs6-_avSqjLVGcq9tgSupUcybaWHq-SOnPduaimx_Xzwo3Xghq8WCWMEHMrHSDELjqcmaVpqwm5CuujT9MW1nnwj6H1ddMm4lIg7PwV-VTjdCUS2qznN8Brjw4-iyKwlie75Moo" width="128" />
 
   # YouTube Desktop by Clivon
   **The Native, High-Performance Experience.**
