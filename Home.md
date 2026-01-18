@@ -62,7 +62,7 @@ Hover near the bottom center of the window to reveal the **Floating Dock**.
 # 📦 Installation
 
 ### Windows
-Download the latest `.msi` installer from our [**Releases Page**](../../releases/tag/YouTubev1.0.1).
+Download the latest `.msi` installer from our [**Releases Page**](https://github.com/vkannantech/clivon/releases/tag/YouTubev1.0.1).
 > *Note: Windows SmartScreen may prompt you. Since this is an open-source tool, click "Run Anyway".*
 
 ### macOS
